@@ -106,6 +106,13 @@ Technologies : goroutines (concurrence), Git, GitHub.`
     },
     images: [
       "screen/TAP/cli.png",
+      "screen/TAP/connect.png",
+      "screen/TAP/tavern.png",
+      "screen/TAP/map.png",
+      "screen/TAP/forest.png",
+      "screen/TAP/castle.png",
+      "screen/TAP/chat.png",
+      "screen/TAP/fight.png"
     ]
   },
   {
