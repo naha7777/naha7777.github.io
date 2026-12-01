@@ -60,37 +60,51 @@ Technologies : Vite, Pinia, npm, Docker, WebSocket, Fetch API.`
     ]
   },
   {
-    title: "The_Answer_Protocol (not finished yet)",
+    title: "The_Answer_Protocol",
     language: "GoLang",
     description: {
-      en: `Purpose: Build a small multiplayer text adventure with a TCP server and two clients:
-one  command-line (CLI), one graphical interface (GUI) as a team of 3.
+      en: `Purpose: Build, as a team of 3, a small multiplayer text adventure game with a TCP server and two clients: one command-line (CLI) and one with a graphical interface (GUI).
 
-My role: server and CLI developer.
+My role: team lead, server and CLI developer.
 
 I was responsible for:
+- leading the project and coordinating the team,
 - designing and maintaining the server,
-- handling client connections to it,
+- handling client connections to the server,
+- building my own CLI client, with a command history navigable with the up and down arrow keys,
 - implementing the commands and actions available to players:
       - logging in and logging out,
       - picking up and dropping items,
       - quest system,
       - communicating with other players,
-      - creating a group,
+      - creating a group, leaving it, joining it or inviting another player in it,
       - combat system,
       - talking to non-player characters (NPCs),
       - moving around the map,
-- the messages sent by the server to players.
+- the messages sent by the server to players,
+- the server logs,
+- the server security :
+  - anti-spam,
+  - control characters filtering,
+  - command flood protection,
+  - connection limit,
+  - rapid connections protection,
+  - crash isolation,
+  - world integrity,
+- creating the game world: map, NPCs, items, quests and dialogues,
+- writing the documentation.
 
-Technologies: Goroutines (concurrency), Git, GitHub.`,
+Technologies: Goroutines (concurrency), Fyne, Git, GitHub.`,
 
       fr: `Objectif : créer, en équipe de 3, un petit jeu d'aventure multijoueur en mode texte, avec un serveur TCP et deux clients : l'un en ligne de commande (CLI) et l'autre avec une interface graphique (GUI).
 
-Mon rôle : développer le serveur et le client en ligne de commande.
+Mon rôle : chef de projet, développeuse du serveur et du client en ligne de commande.
 
 J'étais responsable de :
+- la direction du projet et la coordination de l'équipe,
 - la conception et la maintenabilité du serveur,
-- la gestion des connexions des clients à celui-ci,
+- la gestion des connexions des clients au serveur,
+- la création de mon propre client en ligne de commande, avec un historique de commandes navigable avec les flèches haut et bas,
 - l'implémentation des commandes et actions que les joueurs peuvent effectuer :
       - se connecter et se déconnecter,
       - ramasser et lâcher des objets,
@@ -100,9 +114,20 @@ J'étais responsable de :
       - système de combat,
       - dialoguer avec les personnages non joueurs (PNJ),
       - se déplacer dans la carte,
-- les messages envoyés par le serveur aux joueurs.
+- les messages envoyés par le serveur aux joueurs,
+- les logs du serveur,
+- la sécurité du serveur :
+      - anti-spam,
+      - filtrage des caractères de contrôle,
+      - protection contre le flood de commandes,
+      - limite de connexions,
+      - protection contre les connexions trop rapprochées,
+      - isolation des crashs,
+      - intégrité du monde,
+- la création du monde du jeu : carte, PNJ, objets, quêtes et dialogues,
+- la rédaction de la documentation.
 
-Technologies : goroutines (concurrence), Git, GitHub.`
+Technologies : goroutines (concurrence), Fyne, Git, GitHub.`
     },
     images: [
       "screen/TAP/cli.png",
